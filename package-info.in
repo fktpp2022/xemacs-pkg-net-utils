@@ -1,0 +1,21 @@
+(net-utils
+  (standards-version 1.1
+   version VERSION
+   author-version AUTHOR_VERSION
+   date DATE
+   build-date BUILD_DATE
+   maintainer MAINTAINER
+   distribution xemacs
+   priority low
+   category CATEGORY
+   dump nil
+   description "Miscellaneous Networking Utilities."
+   filename FILENAME
+   md5sum MD5SUM
+   size SIZE
+   provides (ilisp-browse-cltl2 xemacsbug feedmail metamail
+	     net-utils rcompile shadowfile webjump webster-www
+	     dig dns dns-mode xml google-query mozmail)
+   requires (REQUIRES)
+   type single
+))
